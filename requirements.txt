@@ -1,0 +1,13 @@
+beautifulsoup4
+
+chromadb
+
+sentence-transformers
+
+google-genai
+
+python-dotenv
+
+pytest
+
+streamlit

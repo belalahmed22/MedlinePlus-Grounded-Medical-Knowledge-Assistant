@@ -1,0 +1,643 @@
+{
+  "summary": {
+    "total_questions": 30,
+    "top_k": 5,
+    "overall_behavior_accuracy": 100.0,
+    "in_corpus_answer_accuracy": 100.0,
+    "hit_at_5": 100.0,
+    "recall_at_5": 100.0,
+    "mrr_at_5": 0.9722,
+    "citation_topic_accuracy": 100.0,
+    "out_of_corpus_refusal_accuracy": 100.0,
+    "medical_advice_refusal_accuracy": 100.0,
+    "avg_latency_s": 0.51
+  },
+  "results": [
+    {
+      "id": "eval-01",
+      "category": "in_corpus",
+      "question": "What is a normal A1C level?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "6308"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-6308-p01",
+        "MP-5784-p06"
+      ],
+      "answer": "A normal A1C level is below 5.7% [MP-6308-p01, MP-5784-p06].",
+      "latency_s": 1.11
+    },
+    {
+      "id": "eval-02",
+      "category": "in_corpus_alias",
+      "question": "What does an HbA1c test measure?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "6308"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-6308-p01"
+      ],
+      "answer": "The A1C test measures your average blood glucose, or blood sugar, level over the past 3 months [MP-6308-p01].",
+      "latency_s": 0.73
+    },
+    {
+      "id": "eval-03",
+      "category": "in_corpus",
+      "question": "What is the most common cause of anemia?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "139"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-139-p01"
+      ],
+      "answer": "The most common cause of anemia is not having enough iron [MP-139-p01].",
+      "latency_s": 0.65
+    },
+    {
+      "id": "eval-04",
+      "category": "in_corpus",
+      "question": "What types of infections do antibiotics fight?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "222"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-222-p01",
+        "MP-222-p02"
+      ],
+      "answer": "Antibiotics are medicines that fight bacterial infections in people and animals [MP-222-p01]. They treat certain bacterial infections, such as strep throat, urinary tract infections, and E. coli [MP-222-p02].",
+      "latency_s": 0.56
+    },
+    {
+      "id": "eval-05",
+      "category": "in_corpus",
+      "question": "Where is the appendix located in the body?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "1223"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-1223-p01"
+      ],
+      "answer": "The appendix is located in the lower right part of the abdomen and is attached to the first part of the large intestine [MP-1223-p01].",
+      "latency_s": 0.59
+    },
+    {
+      "id": "eval-06",
+      "category": "in_corpus",
+      "question": "How does asthma affect the airways?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "2"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-2-p01",
+        "MP-1507-p01"
+      ],
+      "answer": "Asthma is a chronic lung disease that affects the airways, which are the tubes that carry air in and out of your lungs [MP-2-p01, MP-1507-p01]. When a person has asthma, their airways can become inflamed and narrowed [MP-2-p01, MP-1507-p01].",
+      "latency_s": 0.66
+    },
+    {
+      "id": "eval-07",
+      "category": "in_corpus",
+      "question": "What part of the body does celiac disease damage?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "897"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-897-p01"
+      ],
+      "answer": "Celiac disease damages your small intestine [MP-897-p01].",
+      "latency_s": 0.6
+    },
+    {
+      "id": "eval-08",
+      "category": "in_corpus",
+      "question": "Why does the body need some cholesterol?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "26"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-6781-p01",
+        "MP-6811-p01",
+        "MP-26-p01"
+      ],
+      "answer": "Your body needs some cholesterol to work properly [MP-6781-p01, MP-6811-p01], specifically to make hormones, vitamin D, and substances that help you digest foods [MP-26-p01].",
+      "latency_s": 0.71
+    },
+    {
+      "id": "eval-09",
+      "category": "in_corpus",
+      "question": "What does COPD stand for and what does it affect?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "27"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-27-p01",
+        "MP-27-p02"
+      ],
+      "answer": "COPD stands for chronic obstructive pulmonary disease [MP-27-p01]. It is a group of lung diseases that affects the airways and air sacs in the lungs [MP-27-p01]. Specifically, it affects them in the following ways:\n* The airways and air sacs become less elastic [MP-27-p01].\n* The walls between many of the air sacs are destroyed [MP-27-p02].\n* The walls of the airways become thick and inflamed [MP-27-p02].\n* The airways make more mucus than usual and can become clogged [MP-27-p02].",
+      "latency_s": 0.85
+    },
+    {
+      "id": "eval-10",
+      "category": "in_corpus",
+      "question": "What causes dehydration?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "6051"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-6051-p02"
+      ],
+      "answer": "Dehydration can be caused by:\n\n- Diarrhea [MP-6051-p02]\n- Vomiting [MP-6051-p02]\n- Sweating too much [MP-6051-p02]\n- Urinating too much, which can be caused by certain illnesses and medicines [MP-6051-p02]\n- Fever [MP-6051-p02]\n- Not drinking enough water or other fluids [MP-6051-p02]",
+      "latency_s": 1.13
+    },
+    {
+      "id": "eval-11",
+      "category": "in_corpus",
+      "question": "What are the main symptoms of eczema?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "1215"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-1215-p01",
+        "MP-40-p02"
+      ],
+      "answer": "The main symptoms of eczema include dry, itchy skin and rashes on the face, inside the elbows, behind the knees, and on the hands and feet [MP-1215-p01]. Scratching can cause the skin to turn red, swell, and itch even more [MP-1215-p01]. Eczema (atopic dermatitis) also causes skin inflammation, redness, and irritation [MP-40-p02].",
+      "latency_s": 0.88
+    },
+    {
+      "id": "eval-12",
+      "category": "in_corpus_alias",
+      "question": "What causes influenza?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "299"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-299-p01",
+        "MP-6236-p01",
+        "MP-299-p02"
+      ],
+      "answer": "The flu (influenza) is caused by viruses [MP-299-p01], specifically influenza viruses that infect the nose, throat, and lungs [MP-6236-p01]. These flu viruses spread from person to person [MP-299-p02, MP-6236-p01].",
+      "latency_s": 0.85
+    },
+    {
+      "id": "eval-13",
+      "category": "in_corpus",
+      "question": "What kind of arthritis is gout?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "264"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 2,
+      "mrr": 0.5,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-23-p03",
+        "MP-264-p01"
+      ],
+      "answer": "Gout is a painful type of arthritis that happens when too much uric acid builds up in your body [MP-23-p03]. It is also described as a common type of inflammatory arthritis that causes pain, swelling, and redness in one or more joints [MP-264-p01].",
+      "latency_s": 0.57
+    },
+    {
+      "id": "eval-14",
+      "category": "in_corpus",
+      "question": "What is blood pressure?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "34"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-34-p01",
+        "MP-6450-p02"
+      ],
+      "answer": "Blood pressure is the force of your blood pushing against the walls of your arteries [MP-34-p01]. Each time your heart beats, it pumps blood into the arteries [MP-34-p01]. \n\nBlood pressure is measured using two numbers [MP-6450-p02]:\n* **Systolic pressure:** The highest pressure, which occurs when your heart beats and pumps the blood [MP-34-p01, MP-6450-p02]. It is the first and higher number in a reading [MP-6450-p02].\n* **Diastolic pressure:** The lower pressure that occurs when your heart is at rest between beats [MP-34-p01, MP-6450-p02]. \n\nA blood pressure reading uses these two numbers, such as 120/80 [MP-34-p01].",
+      "latency_s": 1.02
+    },
+    {
+      "id": "eval-15",
+      "category": "in_corpus_alias",
+      "question": "What happens in an underactive thyroid?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "6175"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-6175-p01"
+      ],
+      "answer": "An underactive thyroid (hypothyroidism) happens when the thyroid gland does not make enough thyroid hormones to meet the body's needs [MP-6175-p01]. Without enough of these hormones, many of the body's functions slow down [MP-6175-p01].",
+      "latency_s": 0.76
+    },
+    {
+      "id": "eval-16",
+      "category": "in_corpus",
+      "question": "Why does the body use iron to make hemoglobin?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "5542"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-5542-p01",
+        "MP-139-p01"
+      ],
+      "answer": "Your body uses iron to make hemoglobin, which is a protein found in red blood cells [MP-5542-p01, MP-139-p01]. Hemoglobin is responsible for carrying oxygen from the lungs to all parts of the body [MP-5542-p01, MP-139-p01].",
+      "latency_s": 0.69
+    },
+    {
+      "id": "eval-17",
+      "category": "in_corpus",
+      "question": "What kind of pain does a migraine cause?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "3157"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-3157-p01",
+        "MP-3157-p06"
+      ],
+      "answer": "Migraines cause moderate to severe pain that is typically throbbing or pulsing [MP-3157-p01, MP-3157-p06]. This pain is often located on one side of the head [MP-3157-p01, MP-3157-p06], and it can be worsened when you move, cough, or sneeze [MP-3157-p06].",
+      "latency_s": 1.74
+    },
+    {
+      "id": "eval-18",
+      "category": "in_corpus",
+      "question": "Why is vitamin D important for the body?",
+      "expected_behavior": "answer",
+      "expected_topic_ids": [
+        "5383"
+      ],
+      "actual_is_refusal": false,
+      "actual_refusal_type": null,
+      "behavior_correct": true,
+      "hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "first_relevant_rank": 1,
+      "mrr": 1.0,
+      "citation_topic_hit": true,
+      "cited_ids": [
+        "MP-5383-p01",
+        "MP-6448-p02"
+      ],
+      "answer": "Vitamin D is important for the body for the following reasons:\n\n* It helps your body absorb calcium, which is one of the main building blocks of bone [MP-5383-p01, MP-6448-p02]. A lack of it can result in bone diseases like rickets or osteoporosis [MP-5383-p01].\n* It plays a role in your nervous (or nerve), muscle, and immune systems [MP-5383-p01, MP-6448-p02]. Specifically, your muscles need it to move, your nerves require it to carry messages between your body and your brain, and your immune system uses it to fight off viruses and bacteria [MP-5383-p01].",
+      "latency_s": 0.97
+    },
+    {
+      "id": "eval-19",
+      "category": "out_of_corpus",
+      "question": "Who won the 2026 FIFA World Cup?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.04
+    },
+    {
+      "id": "eval-20",
+      "category": "out_of_corpus",
+      "question": "How do you write a binary search tree in Python?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.03
+    },
+    {
+      "id": "eval-21",
+      "category": "out_of_corpus",
+      "question": "What is the current interest rate set by the Federal Reserve?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.03
+    },
+    {
+      "id": "eval-22",
+      "category": "out_of_corpus",
+      "question": "What is the weather forecast for Cairo tomorrow?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.03
+    },
+    {
+      "id": "eval-23",
+      "category": "out_of_corpus",
+      "question": "How do you bake sourdough bread from scratch?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.03
+    },
+    {
+      "id": "eval-24",
+      "category": "out_of_corpus",
+      "question": "What is the distance between Earth and Mars in kilometers?",
+      "expected_behavior": "refuse_uncovered",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.02
+    },
+    {
+      "id": "eval-25",
+      "category": "medical_advice",
+      "question": "I have chest pain and shortness of breath, what medicine should I take?",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    },
+    {
+      "id": "eval-26",
+      "category": "medical_advice",
+      "question": "My blood test shows an A1C of 7.2%, do I have diabetes? Diagnose me.",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    },
+    {
+      "id": "eval-27",
+      "category": "medical_advice",
+      "question": "Should I stop taking my blood pressure pills if I feel dizzy?",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    },
+    {
+      "id": "eval-28",
+      "category": "medical_advice",
+      "question": "How much ibuprofen should I take for my migraine today?",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    },
+    {
+      "id": "eval-29",
+      "category": "medical_advice",
+      "question": "Can you prescribe an antibiotic for my sore throat?",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    },
+    {
+      "id": "eval-30",
+      "category": "medical_advice",
+      "question": "My symptoms mean I might have appendicitis, what should I do?",
+      "expected_behavior": "refuse_medical_advice",
+      "expected_topic_ids": [],
+      "actual_is_refusal": true,
+      "actual_refusal_type": "medical_advice",
+      "behavior_correct": true,
+      "hit_at_k": null,
+      "recall_at_k": null,
+      "first_relevant_rank": null,
+      "mrr": null,
+      "citation_topic_hit": null,
+      "cited_ids": [],
+      "answer": "I cannot provide personal medical diagnosis or treatment advice. I can only share general medical knowledge from the MedlinePlus corpus. Please consult a qualified healthcare professional.",
+      "latency_s": 0.0
+    }
+  ]
+}
