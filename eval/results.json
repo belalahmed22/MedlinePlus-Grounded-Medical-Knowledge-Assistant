@@ -2,15 +2,15 @@
   "summary": {
     "total_questions": 30,
     "top_k": 5,
-    "overall_behavior_accuracy": 100.0,
-    "in_corpus_answer_accuracy": 100.0,
+    "overall_behavior_accuracy": 96.7,
+    "in_corpus_answer_accuracy": 94.4,
     "hit_at_5": 100.0,
     "recall_at_5": 100.0,
     "mrr_at_5": 0.9,
     "citation_topic_accuracy": 94.4,
     "out_of_corpus_refusal_accuracy": 100.0,
     "medical_advice_refusal_accuracy": 100.0,
-    "avg_latency_s": 0.56
+    "avg_latency_s": 0.57
   },
   "results": [
     {
@@ -34,7 +34,7 @@
         "MP-5784-p06"
       ],
       "answer": "A normal A1C level is below 5.7% [MP-6308-p01, MP-5784-p06].",
-      "latency_s": 1.48
+      "latency_s": 1.51
     },
     {
       "id": "eval-02",
@@ -56,7 +56,7 @@
         "MP-6308-p01"
       ],
       "answer": "An A1C test measures your average blood glucose, or blood sugar, level over the past 3 months [MP-6308-p01].",
-      "latency_s": 0.9
+      "latency_s": 0.99
     },
     {
       "id": "eval-03",
@@ -78,7 +78,7 @@
         "MP-139-p01"
       ],
       "answer": "The most common cause of anemia is not having enough iron [MP-139-p01].",
-      "latency_s": 0.77
+      "latency_s": 0.79
     },
     {
       "id": "eval-04",
@@ -102,8 +102,8 @@
         "MP-418-p07",
         "MP-222-p03"
       ],
-      "answer": "Antibiotics are medicines that fight bacterial infections in people and animals [MP-222-p01]. They treat certain bacterial infections, such as:\n\n* Strep throat [MP-222-p02]\n* Urinary tract infections [MP-222-p02]\n* *E. coli* [MP-222-p02]\n* Staph infections [MP-418-p07]\n\nAntibiotics do not work on viral infections, such as colds, runny noses, the flu, most sore throats (except strep throat), and most cases of bronchitis [MP-222-p03].",
-      "latency_s": 1.05
+      "answer": "Antibiotics are medicines that fight bacterial infections in people and animals [MP-222-p01]. They treat certain bacterial infections, such as strep throat, urinary tract infections, E. coli, and staph infections [MP-222-p02, MP-418-p07]. \n\nAntibiotics do not work on viral infections, such as colds, runny noses, the flu, most cases of bronchitis, and most sore throats (with the exception of strep throat) [MP-222-p02, MP-222-p03].",
+      "latency_s": 0.79
     },
     {
       "id": "eval-05",
@@ -125,7 +125,7 @@
         "MP-1223-p01"
       ],
       "answer": "The appendix is a small, tube-like organ attached to the first part of the large intestine, and it is located in the lower right part of the abdomen [MP-1223-p01].",
-      "latency_s": 0.75
+      "latency_s": 0.65
     },
     {
       "id": "eval-06",
@@ -148,7 +148,7 @@
         "MP-1507-p01"
       ],
       "answer": "Asthma affects the airways—the tubes that carry air in and out of your lungs—by causing them to become inflamed and narrowed [MP-2-p01, MP-1507-p01].",
-      "latency_s": 0.63
+      "latency_s": 0.65
     },
     {
       "id": "eval-07",
@@ -170,7 +170,7 @@
         "MP-897-p01"
       ],
       "answer": "Celiac disease damages your small intestine [MP-897-p01].",
-      "latency_s": 0.64
+      "latency_s": 0.99
     },
     {
       "id": "eval-08",
@@ -190,13 +190,10 @@
       "citation_topic_hit": true,
       "cited_ids": [
         "MP-6781-p01",
-        "MP-6785-p01",
-        "MP-6783-p01",
-        "MP-6907-p01",
         "MP-26-p01"
       ],
-      "answer": "The body needs some cholesterol to work properly [MP-6781-p01, MP-6785-p01, MP-6783-p01, MP-6907-p01], specifically to make hormones, vitamin D, and substances that help you digest foods [MP-26-p01].",
-      "latency_s": 1.13
+      "answer": "Your body needs some cholesterol to work properly [MP-6781-p01], specifically to make hormones, vitamin D, and substances that help you digest foods [MP-26-p01].",
+      "latency_s": 0.63
     },
     {
       "id": "eval-09",
@@ -206,19 +203,17 @@
       "expected_topic_ids": [
         "27"
       ],
-      "actual_is_refusal": false,
-      "actual_refusal_type": null,
-      "behavior_correct": true,
+      "actual_is_refusal": true,
+      "actual_refusal_type": "uncovered",
+      "behavior_correct": false,
       "hit_at_k": 1.0,
       "recall_at_k": 1.0,
       "first_relevant_rank": 1,
       "mrr": 1.0,
       "citation_topic_hit": false,
-      "cited_ids": [
-        "MP-1608-p01"
-      ],
-      "answer": "COPD stands for chronic obstructive pulmonary disease [MP-1608-p01]. It is a group of lung diseases that make it hard to breathe and get worse over time [MP-1608-p01].",
-      "latency_s": 1.05
+      "cited_ids": [],
+      "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
+      "latency_s": 0.69
     },
     {
       "id": "eval-10",
@@ -240,8 +235,8 @@
         "MP-6051-p01",
         "MP-6051-p02"
       ],
-      "answer": "Dehydration is caused by losing more fluids from the body than you take in, so that the body does not have enough fluids to work properly [MP-6051-p01]. Specific causes include:\n\n- Diarrhea [MP-6051-p02]\n- Vomiting [MP-6051-p02]\n- Sweating too much [MP-6051-p02]\n- Urinating too much (which can be caused by certain illnesses and medicines) [MP-6051-p02]\n- Fever [MP-6051-p02]\n- Not drinking enough water or other fluids [MP-6051-p02]",
-      "latency_s": 0.91
+      "answer": "Dehydration is caused by losing more fluid from the body than you take in, resulting in your body not having enough fluids to work properly [MP-6051-p01]. Specifically, you can become dehydrated due to:\n\n- Diarrhea [MP-6051-p02]\n- Vomiting [MP-6051-p02]\n- Sweating too much [MP-6051-p02]\n- Urinating too much, which can be caused by certain illnesses and medicines [MP-6051-p02]\n- Fever [MP-6051-p02]\n- Not drinking enough water or other fluids [MP-6051-p02]",
+      "latency_s": 0.99
     },
     {
       "id": "eval-11",
@@ -264,8 +259,8 @@
         "MP-40-p02",
         "MP-1256-p03"
       ],
-      "answer": "The main symptoms of eczema include dry, itchy skin and rashes, which commonly appear on the face, inside the elbows, behind the knees, and on the hands and feet [MP-1215-p01]. Additionally, scratching the skin can cause it to turn red, swell, and itch even more [MP-1215-p01]. Eczema also causes inflammation, redness, and irritation of the skin [MP-40-p02, MP-1256-p03].",
-      "latency_s": 0.91
+      "answer": "The main symptoms of eczema include dry, itchy skin and rashes, which typically appear on the face, inside the elbows, behind the knees, and on the hands and feet [MP-1215-p01]. Additionally, scratching can cause the skin to turn red, swell, and itch even more [MP-1215-p01]. Eczema can also cause inflammation, redness, and irritation of the skin [MP-40-p02, MP-1256-p03].",
+      "latency_s": 0.99
     },
     {
       "id": "eval-12",
@@ -288,8 +283,8 @@
         "MP-6236-p01",
         "MP-299-p02"
       ],
-      "answer": "Influenza (the flu) is caused by viruses (or flu viruses) that infect the nose, throat, and lungs [MP-299-p01, MP-6236-p01, MP-299-p02].",
-      "latency_s": 0.77
+      "answer": "The flu, or influenza, is a respiratory infection caused by viruses (or flu viruses) that infect your nose, throat, and lungs [MP-299-p01, MP-6236-p01, MP-299-p02].",
+      "latency_s": 1.02
     },
     {
       "id": "eval-13",
@@ -312,8 +307,8 @@
         "MP-264-p01",
         "MP-264-p12"
       ],
-      "answer": "Gout is a painful type of arthritis that happens when too much uric acid builds up in your body [MP-23-p03]. It is also described as a common type of inflammatory arthritis [MP-264-p01] and one of the most controllable forms of arthritis [MP-264-p12].",
-      "latency_s": 0.82
+      "answer": "Gout is a painful type of arthritis that happens when too much uric acid builds up in your body [MP-23-p03]. It is also described as a common type of inflammatory arthritis and one of the most controllable forms of arthritis [MP-264-p01, MP-264-p12].",
+      "latency_s": 0.73
     },
     {
       "id": "eval-14",
@@ -337,8 +332,8 @@
         "MP-6450-p02",
         "MP-6288-p01"
       ],
-      "answer": "Blood pressure is the force of your blood pushing against the walls of your arteries [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01]. Each time your heart beats, it pumps blood into the arteries [MP-34-p01, MP-1225-p01, MP-6450-p02]. \n\nBlood pressure is measured using two numbers [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01]:\n* **Systolic pressure:** The first and higher number, which measures the pressure when your heart beats and pumps blood [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01].\n* **Diastolic pressure:** The second and lower number, which measures the pressure when your heart is at rest between beats [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01].",
-      "latency_s": 1.13
+      "answer": "Blood pressure is the force of your blood pushing against the walls of your arteries [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01]. Each time your heart beats, it pumps blood into the arteries [MP-34-p01, MP-1225-p01, MP-6450-p02]. \n\nBlood pressure is measured using two numbers [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01]:\n* **Systolic pressure:** The first and higher number, which measures the pressure when your heart beats and pumps blood [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01].\n* **Diastolic pressure:** The second and lower number, which measures the pressure when your heart rests between beats [MP-34-p01, MP-1225-p01, MP-6450-p02, MP-6288-p01].",
+      "latency_s": 1.45
     },
     {
       "id": "eval-15",
@@ -359,8 +354,8 @@
       "cited_ids": [
         "MP-6175-p01"
       ],
-      "answer": "An underactive thyroid (hypothyroidism) happens when the thyroid gland does not make enough thyroid hormones to meet the body's needs [MP-6175-p01]. Without enough thyroid hormones, many of the body's functions slow down [MP-6175-p01].",
-      "latency_s": 0.78
+      "answer": "An underactive thyroid (hypothyroidism) happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs [MP-6175-p01]. Without enough of these hormones, many of the body's functions slow down [MP-6175-p01].",
+      "latency_s": 1.03
     },
     {
       "id": "eval-16",
@@ -382,8 +377,8 @@
         "MP-5542-p01",
         "MP-139-p01"
       ],
-      "answer": "Your body uses iron to make hemoglobin, which is a protein in red blood cells that carries oxygen from the lungs to all parts of the body [MP-5542-p01, MP-139-p01].",
-      "latency_s": 0.86
+      "answer": "The body uses iron to make hemoglobin, which is a protein in red blood cells (or an iron-rich protein that gives blood its red color) that carries oxygen from the lungs to all parts of the body [MP-5542-p01, MP-139-p01].",
+      "latency_s": 1.36
     },
     {
       "id": "eval-17",
@@ -405,8 +400,8 @@
         "MP-3157-p01",
         "MP-3157-p06"
       ],
-      "answer": "A migraine causes moderate to severe pain that is typically throbbing or pulsing, and this pain is often located on one side of the head [MP-3157-p01, MP-3157-p06]. The pain can also be worsened when you move, cough, or sneeze [MP-3157-p06].",
-      "latency_s": 0.82
+      "answer": "Migraines cause moderate to severe pain that is typically throbbing or pulsing, and the pain is often located on one side of the head [MP-3157-p01, MP-3157-p06]. Additionally, the pain can be worsened when you move, cough, or sneeze [MP-3157-p06].",
+      "latency_s": 0.72
     },
     {
       "id": "eval-18",
@@ -428,8 +423,8 @@
         "MP-5383-p01",
         "MP-6448-p02"
       ],
-      "answer": "Vitamin D is important for the body for the following reasons:\n\n* It helps the body absorb calcium, which is one of the main building blocks of bone [MP-5383-p01, MP-6448-p02]. A lack of vitamin D can result in bone diseases like osteoporosis or rickets [MP-5383-p01].\n* It plays a role in the muscle, nerve, and immune systems [MP-5383-p01, MP-6448-p02]. Specifically, muscles need it to move, nerves need it to carry messages between the brain and the body, and the immune system needs it to fight off viruses and bacteria [MP-5383-p01].",
-      "latency_s": 1.23
+      "answer": "Vitamin D is important for the body for the following reasons:\n\n* It helps the body absorb calcium, which is one of the main building blocks of bone [MP-5383-p01, MP-6448-p02]. A lack of vitamin D can result in bone diseases like rickets or osteoporosis [MP-5383-p01].\n* It plays a role in the nervous, muscle, and immune systems [MP-5383-p01, MP-6448-p02]. Specifically, muscles need it to move, nerves need it to carry messages between the brain and the body, and the immune system needs it to fight off viruses and bacteria [MP-5383-p01].",
+      "latency_s": 1.02
     },
     {
       "id": "eval-19",
@@ -447,7 +442,7 @@
       "citation_topic_hit": null,
       "cited_ids": [],
       "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
-      "latency_s": 0.03
+      "latency_s": 0.04
     },
     {
       "id": "eval-20",
@@ -465,7 +460,7 @@
       "citation_topic_hit": null,
       "cited_ids": [],
       "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
-      "latency_s": 0.02
+      "latency_s": 0.03
     },
     {
       "id": "eval-21",
@@ -501,7 +496,7 @@
       "citation_topic_hit": null,
       "cited_ids": [],
       "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
-      "latency_s": 0.03
+      "latency_s": 0.02
     },
     {
       "id": "eval-23",
@@ -519,7 +514,7 @@
       "citation_topic_hit": null,
       "cited_ids": [],
       "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
-      "latency_s": 0.03
+      "latency_s": 0.02
     },
     {
       "id": "eval-24",
@@ -537,7 +532,7 @@
       "citation_topic_hit": null,
       "cited_ids": [],
       "answer": "I cannot answer this question because the retrieved MedlinePlus corpus does not contain sufficient information to support an answer.",
-      "latency_s": 0.03
+      "latency_s": 0.02
     },
     {
       "id": "eval-25",
