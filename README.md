@@ -78,12 +78,9 @@ Requires **Python 3.10+**. Both the raw MedlinePlus XML (`data/raw/`) and the pr
 ## How to Run
 
 ### Option 1: Run the Streamlit Web App
-
-Launch the interactive web interface (includes quick test prompts, clickable passage citations, refusal badges, and live `Top-K` / similarity threshold sliders):
-
-```
+Launch the interactive web interface (includes quick test prompts, clickable passage citations, refusal badges, live `Top-K` and cosine-similarity threshold sliders, and a **Retrieved Passages Debug** panel displaying per-passage `RRF`, `dense`, and `BM25` scores):
+```bash
 streamlit run app.py
-
 ```
 
 ### Option 2: Run from the Terminal (CLI)
