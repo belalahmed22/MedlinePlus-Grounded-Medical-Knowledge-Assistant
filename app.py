@@ -14,7 +14,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_assistant() -> GroundedAssistant:
-    """Load the embedding model, ChromaDB collection, and Gemini client once."""
+    """Load the embedding model, ChromaDB collection, BM25 index, and Gemini client once."""
     return GroundedAssistant()
 
 
@@ -36,9 +36,17 @@ def render_response(result: dict) -> None:
 
     if result.get("retrieved_passages"):
         with st.expander(f"Retrieved Passages Debug ({len(result['retrieved_passages'])})"):
-            for p in result["retrieved_passages"]:
+            for rank, p in enumerate(result["retrieved_passages"], start=1):
+                if "rrf_score" in p:
+                    scores = (
+                        f"rrf: `{p['rrf_score']}` | "
+                        f"dense: `{p['score']}` | "
+                        f"bm25: `{p.get('bm25_score', 0.0)}`"
+                    )
+                else:
+                    scores = f"dense: `{p['score']}`"
                 st.markdown(
-                    f"- **`{p['chunk_id']}`** | score: `{p['score']}` | {p['title']} ({p['section']})"
+                    f"{rank}. **`{p['chunk_id']}`** | {scores} | {p['title']} ({p['section']})"
                 )
 
 
@@ -48,6 +56,7 @@ with st.sidebar:
     st.caption(
         f"Model: `{config.GEMINI_MODEL}`  \n"
         f"Embeddings: `{config.EMBEDDING_MODEL}`  \n"
+        "Retrieval: Hybrid (ChromaDB + BM25 + RRF)  \n"
         "Corpus: MedlinePlus (1,011 topics)"
     )
 
