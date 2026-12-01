@@ -210,7 +210,7 @@ Both retrieval configurations were evaluated on the same 30-question benchmark (
 | Citation topic accuracy | **100.0%** (18/18) | 94.4% (17/18) | 
 | Out-of-corpus refusal accuracy | **100.0%** (6/6) | **100.0%** (6/6) | 
 | Medical advice refusal accuracy | **100.0%** (6/6) | **100.0%** (6/6) | 
-| Average latency | **0.51s** | 0.56s | 
+| Average latency | **0.51s** | 0.57s | 
 
 **Key finding from the A/B experiment**: Because `embedding_text` already includes MedlinePlus `aliases`, dense semantic search alone achieved `0.9722 MRR@5` and `100%` primary-topic citation accuracy. Adding equal-weight BM25 without question-word filtering slightly lowered `MRR@5` (`0.9000`) and shifted one citation (`17/18 = 94.4%`) to a related secondary topic when generic query words matched across multiple articles. Weighted RRF (favoring dense scores) or adding a cross-encoder reranker is the clear next tuning step.
 
