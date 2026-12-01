@@ -37,7 +37,7 @@ medical_rag_project/
 
 ```
 
-## Setup (Fresh Clone)
+## Setup
 
 Requires **Python 3.10+**. Both the raw MedlinePlus XML (`data/raw/`) and the preprocessed corpus (`data/processed/`) are included in this repository so no external data download is required.
 
@@ -128,7 +128,7 @@ python -m eval.run_eval
 
   * Split into **4,617 passages** (`CHUNK_SIZE = 700`, `CHUNK_OVERLAP = 100`) with deterministic citation IDs (`MP-{topic_id}-p{num:02d}`). Each chunk embeds a contextual header (`Topic + Aliases + Section`) while storing clean `passage_text` for LLM reading and citation display.
 
-## How Retrieval Works (In Detail)
+## How Retrieval Works
 
 Before retrieval runs, `src/pipeline.py` checks for empty queries and applies a fast, deterministic pre-retrieval safety gate (`is_personal_medical_advice`) to catch personal diagnosis, prescription, or dosage questions (`REFUSAL_MEDICAL_ADVICE`) without touching the index or LLM.
 
