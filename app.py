@@ -4,16 +4,10 @@ import os
 import chromadb
 import streamlit as st
 
-# Sync Streamlit Cloud Secrets into environment variables (no-op locally when using .env)
-try:
-    for key in ("GEMINI_API_KEY", "GEMINI_MODEL", "EMBEDDING_MODEL"):
-        if key in st.secrets and not os.getenv(key):
-            os.environ[key] = str(st.secrets[key])
-except Exception:
-    pass
-
 from src import config
 from src.indexer import build_index
+from src.retriever import MedlinePlusRetriever
+from src.generator import GroundedGenerator
 from src.pipeline import GroundedAssistant
 
 st.set_page_config(
@@ -21,6 +15,16 @@ st.set_page_config(
     page_icon="🩺",
     layout="wide",
 )
+
+
+def get_secret(key: str, default: str = "") -> str:
+    """Read a setting from Streamlit Secrets first, then environment variables."""
+    try:
+        if key in st.secrets:
+            return str(st.secrets[key]).strip()
+    except Exception:
+        pass
+    return os.getenv(key, default).strip()
 
 
 def ensure_index_exists() -> None:
@@ -33,10 +37,12 @@ def ensure_index_exists() -> None:
 
 
 @st.cache_resource
-def load_assistant() -> GroundedAssistant:
+def load_assistant(api_key: str, model_name: str, embedding_model: str) -> GroundedAssistant:
     """Ensure the vector index exists, then load retriever and Gemini client once."""
     ensure_index_exists()
-    return GroundedAssistant()
+    retriever = MedlinePlusRetriever(embedding_model_name=embedding_model)
+    generator = GroundedGenerator(api_key=api_key, model_name=model_name)
+    return GroundedAssistant(retriever=retriever, generator=generator)
 
 
 def render_response(result: dict) -> None:
@@ -71,12 +77,16 @@ def render_response(result: dict) -> None:
                 )
 
 
+api_key = get_secret("GEMINI_API_KEY", config.GEMINI_API_KEY)
+gemini_model = get_secret("GEMINI_MODEL", config.GEMINI_MODEL)
+embedding_model = get_secret("EMBEDDING_MODEL", config.EMBEDDING_MODEL)
+
 # Sidebar: settings and quick test prompts
 with st.sidebar:
     st.title("Settings")
     st.caption(
-        f"Model: `{config.GEMINI_MODEL}`  \n"
-        f"Embeddings: `{config.EMBEDDING_MODEL}`  \n"
+        f"Model: `{gemini_model}`  \n"
+        f"Embeddings: `{embedding_model}`  \n"
         "Retrieval: Hybrid (ChromaDB + BM25 + RRF)  \n"
         "Corpus: MedlinePlus (1,011 topics)"
     )
@@ -115,7 +125,7 @@ st.caption(
 # Initialize assistant and chat history
 try:
     with st.spinner("Loading MedlinePlus index and models (first cloud launch takes ~1 minute)..."):
-        assistant = load_assistant()
+        assistant = load_assistant(api_key, gemini_model, embedding_model)
 except Exception as exc:
     st.error(
         f"Failed to load assistant: {exc}\n\n"
