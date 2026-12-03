@@ -1,8 +1,19 @@
 """Streamlit web UI for the MedlinePlus Grounded Medical-Knowledge Assistant."""
 
+import os
+import chromadb
 import streamlit as st
 
+# Sync Streamlit Cloud Secrets into environment variables (no-op locally when using .env)
+try:
+    for key in ("GEMINI_API_KEY", "GEMINI_MODEL", "EMBEDDING_MODEL"):
+        if key in st.secrets and not os.getenv(key):
+            os.environ[key] = str(st.secrets[key])
+except Exception:
+    pass
+
 from src import config
+from src.indexer import build_index
 from src.pipeline import GroundedAssistant
 
 st.set_page_config(
@@ -12,9 +23,19 @@ st.set_page_config(
 )
 
 
+def ensure_index_exists() -> None:
+    """Build ChromaDB index from chunks.jsonl on first cloud startup if data/index/ is missing."""
+    config.CHROMA_DIR.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(config.CHROMA_DIR))
+    existing = [c.name for c in client.list_collections()]
+    if config.CHROMA_COLLECTION not in existing:
+        build_index()
+
+
 @st.cache_resource
 def load_assistant() -> GroundedAssistant:
-    """Load the embedding model, ChromaDB collection, BM25 index, and Gemini client once."""
+    """Ensure the vector index exists, then load retriever and Gemini client once."""
+    ensure_index_exists()
     return GroundedAssistant()
 
 
@@ -93,11 +114,12 @@ st.caption(
 
 # Initialize assistant and chat history
 try:
-    assistant = load_assistant()
+    with st.spinner("Loading MedlinePlus index and models (first cloud launch takes ~1 minute)..."):
+        assistant = load_assistant()
 except Exception as exc:
     st.error(
         f"Failed to load assistant: {exc}\n\n"
-        "Make sure you ran `python main.py build` and set `GEMINI_API_KEY` in `.env`."
+        "Make sure `data/processed/chunks.jsonl` is present and `GEMINI_API_KEY` is set in Secrets."
     )
     st.stop()
 
