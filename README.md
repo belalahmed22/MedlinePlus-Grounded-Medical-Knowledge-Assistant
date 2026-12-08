@@ -20,7 +20,7 @@ medical_rag_project/
 │   ├── processed/
 │   │   ├── clean_topics.jsonl           # Included cleaned English topics (1,011 docs)
 │   │   └── chunks.jsonl                 # Included citable passages (4,617 chunks)
-│   └── index/                           # Persistent ChromaDB index (gitignored, built locally)
+│   └── index/                           # Persistent ChromaDB index (built locally)
 ├── src/
 │   ├── config.py              # Paths, model settings, thresholds, fixed refusal strings
 │   ├── preprocess.py          # Stream-parses XML, cleans HTML, extracts metadata
